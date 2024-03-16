@@ -1,3 +1,1 @@
-# DS-6371-Project
-DS 6371 Project
-This is a github repository for the DS 6371 Project
+The goal of this project is to predict the sale price of homes in Ames, Iowa using existing data. I strive to utilize various statistical and data analytical techniques in order to derive the best predictive model for the sale price.
