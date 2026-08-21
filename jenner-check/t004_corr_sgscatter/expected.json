@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T08:19:18Z",
+  "_captured_run_id": "r_74d160bda7c54fc3b33304be1739214a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (25 lines)",
+    "NOTE: Wrote trainData (25 rows, 5 columns).",
+    "NOTE: PROC CORR data=trainData",
+    "NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

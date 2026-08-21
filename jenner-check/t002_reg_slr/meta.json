@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_reg_slr",
+  "source_file": "Project_OO.sas",
+  "source_blob_sha": "9cf5a7ed05ff4d07f52c2acf0b713a8ada85d690",
+  "source_commit": "1f221f98a21a9620cb4b9cb60d5a89b2c65ce4b3",
+  "notes": "Original fits PROC REG (SalePrice = GrLivArea) with CooksD/RStudentByLeverage diagnostics, then drops two influential observations by _n_ and refits; here the same PROC REG calls run unchanged against a 25-row inline sample of trainData, with the two deleted _n_ positions adjusted to fall inside the smaller sample (rows 12 and 3 instead of 1299 and 524)."
+}

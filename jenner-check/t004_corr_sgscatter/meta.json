@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_corr_sgscatter",
+  "source_file": "Project_OO.sas",
+  "source_blob_sha": "9cf5a7ed05ff4d07f52c2acf0b713a8ada85d690",
+  "source_commit": "1f221f98a21a9620cb4b9cb60d5a89b2c65ce4b3",
+  "notes": "Original runs PROC CORR followed by a PROC SGSCATTER matrix (SalePrice GrLivArea FullBath) before the multiple-linear-regression fit; here both procs run unchanged against a 25-row inline sample of the same three variables."
+}

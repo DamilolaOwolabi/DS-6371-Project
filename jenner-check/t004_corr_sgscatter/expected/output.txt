@@ -1,0 +1,18 @@
+                    The CORR Procedure
+               3 Variables:    SalePrice   GrLivArea   FullBath
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+SalePrice        25  184160.00000  69659.91195  4604000.00000  90000.00000  345000.00000
+GrLivArea        25    1467.96000    452.88193    36699.00000    854.00000    2376.00000
+FullBath         25       1.56000      0.65064       39.00000      1.00000       3.00000
+   Pearson Correlation Coefficients, N = 25
+          Prob > |r| under H0: Rho=0
+            SalePrice  GrLivArea  FullBath
+--------  --------  --------  --------
+SalePrice   1.00000   0.75540   0.79269
+              .       <.0001    <.0001
+GrLivArea   0.75540   1.00000   0.84101
+            <.0001      .       <.0001
+FullBath   0.79269   0.84101   1.00000
+            <.0001    <.0001      .

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_logtransform",
+  "source_file": "Project_OO.sas",
+  "source_blob_sha": "9cf5a7ed05ff4d07f52c2acf0b713a8ada85d690",
+  "source_commit": "1f221f98a21a9620cb4b9cb60d5a89b2c65ce4b3",
+  "notes": "Original imports train.csv from a hardcoded Windows path and computes log(GrLivArea), log(SalePrice), log(OverallQual), log(FullBath) then PROC MEANS; here a 25-row sample of the same 5 columns (taken from this repo's own train.csv) is inlined via DATALINES in place of the PROC IMPORT, and the log-transform + PROC MEANS logic is unchanged."
+}
