@@ -1,0 +1,89 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalePrice                                              
+
+Source                 DF      Sum of Squares        Mean Square   F Value    Pr > F
+---------------  --------  ------------------  -----------------  --------  --------
+Model                   1   66455820410.48478  66455820410.48478     30.57    <.0001
+Error                  23   50004259589.51522   2174098243.02240                    
+Corrected Total        24  116460080000.00000                                       
+
+Root MSE       46627.22641    R-Square            0.5706
+Dependent Mean  184160.00000    Adj R-Sq            0.5520
+Coeff Var         25.31887
+
+                        Parameter Estimates                         
+
+Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  -----------  --------------  --------  --------
+Intercept         1  13594.91978     32229.20420      0.42    0.6771
+GrLivArea         1    116.19191        21.01595      5.53    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalePrice                                              
+
+Source                 DF      Sum of Squares        Mean Square   F Value    Pr > F
+---------------  --------  ------------------  -----------------  --------  --------
+Model                   1   66455820410.48478  66455820410.48478     30.57    <.0001
+Error                  23   50004259589.51522   2174098243.02240                    
+Corrected Total        24  116460080000.00000                                       
+
+Root MSE       46627.22641    R-Square            0.5706
+Dependent Mean  184160.00000    Adj R-Sq            0.5520
+Coeff Var         25.31887
+
+                        Parameter Estimates                         
+
+Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  -----------  --------------  --------  --------
+Intercept         1  13594.91978     32229.20420      0.42    0.6771
+GrLivArea         1    116.19191        21.01595      5.53    <.0001
+
+
+  Obs  Id  GrLivArea  SalePrice  OverallQual  FullBath
+    1   1       1710     208500            7         2
+    2   2       1262     181500            6         2
+    3   4       1717     140000            7         1
+    4   5       2198     250000            8         2
+    5   6       1362     143000            5         1
+    6   7       1694     307000            8         2
+    7   8       2090     200000            7         2
+    8   9       1774     129900            7         2
+    9  10       1077     118000            5         1
+   10  11       1040     129500            5         1
+   11  13        912     144000            5         1
+   12  14       1494     279500            7         2
+   13  15       1253     157000            6         1
+   14  16        854     132000            7         1
+   15  17       1004     149000            6         1
+   16  18       1296      90000            4         2
+   17  19       1114     159000            5         1
+   18  20       1339     139000            5         1
+   19  21       2376     325300            8         3
+   20  22       1108     139400            7         1
+   21  23       1795     230000            8         2
+   22  24       1060     129900            5         1
+   23  25       1060     154000            5         1
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SalePrice                                              
+
+Source                 DF     Sum of Squares        Mean Square   F Value    Pr > F
+---------------  --------  -----------------  -----------------  --------  --------
+Model                   1  42039672750.69643  42039672750.69643     19.51    0.0002
+Error                  21  45261003771.04270   2155285893.85918                    
+Corrected Total        22  87300676521.73914                                       
+
+Root MSE       46425.05675    R-Square            0.4816
+Dependent Mean  175456.52174    Adj R-Sq            0.4569
+Coeff Var         26.45958
+
+                        Parameter Estimates                         
+
+Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  -----------  --------------  --------  --------
+Intercept         1  30713.42999     34173.08164      0.90    0.3790
+GrLivArea         1    102.15383        23.13010      4.42    0.0002
+

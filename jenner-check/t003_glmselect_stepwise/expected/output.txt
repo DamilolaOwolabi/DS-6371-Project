@@ -1,0 +1,43 @@
+The GLMSELECT Procedure
+
+
+Dependent Variable: SalePrice
+
+
+Number of Observations Used: 20                    
+Number of Observations Used for Testing: 5         
+Test Average Squared Error (ASE): 2190954553.810441
+
+  Cross Validation Information   
+
+                   Item     Value
+-----------------------  --------
+Cross Validation Method    Random
+        Number of Folds         5
+
+Partition Fractions 
+
+      Role  Fraction
+----------  --------
+  Training    0.8000
+Validation    0.0000
+   Testing    0.2000
+
+                                                        Stepwise Selection Summary                                                        
+
+    Step    Action       Effect  Number Effects In  R-Square  Adj R-Sq       AIC      AICC       BIC       SBC      C(p)             PRESS
+--------  --------  -----------  -----------------  --------  --------  --------  --------  --------  --------  --------  ----------------
+       1   Entered  OverallQual                  1    0.5381    0.5124  428.7209  429.4268  430.5467  430.7124    4.8910  41366405963.8960
+       2   Entered    GrLivArea                  2    0.6241    0.5799  426.5988  428.0988  429.5953  429.5860    3.0000  38350435603.4698
+
+           Parameter Estimates           
+
+Parameter        Estimate  Standard Error
+-----------  ------------  --------------
+Intercept    -45733.46626     46750.67842
+GrLivArea        55.37354        28.07175
+OverallQual   22460.74641      9965.28748
+
+R-Square            0.6241    Adj R-Sq            0.5799
+
+

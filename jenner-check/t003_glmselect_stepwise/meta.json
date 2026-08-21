@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_glmselect_stepwise",
+  "source_file": "Project_OO.sas",
+  "source_blob_sha": "9cf5a7ed05ff4d07f52c2acf0b713a8ada85d690",
+  "source_commit": "1f221f98a21a9620cb4b9cb60d5a89b2c65ce4b3",
+  "notes": "Original runs PROC GLMSELECT Stepwise(stop=CV) with cvmethod=random(5) and an 80/20 train/test partition (SalePrice = GrLivArea OverallQual) on the full ~1460-row trainData; here the identical PROC GLMSELECT statement runs unchanged against a 25-row inline sample of the same two predictors."
+}
